@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFRICA VIDEO AI</title>
+<style>
+body{margin:0;background:#0b1020;color:white;font-family:Arial}
+header{text-align:center;padding:25px;background:#14213d}
+header h1{color:#35d6a0}
+main{max-width:700px;margin:auto;padding:20px}
+.card{background:#18243d;padding:20px;border-radius:15px;margin:20px 0}
+h2{color:#35d6a0}
+textarea,select{width:100%;padding:14px;margin:10px 0;background:#0b1020;color:white;border:1px solid #456;border-radius:8px}
+textarea{height:120px}
+button{width:100%;padding:16px;background:#35d6a0;border:0;border-radius:8px;font-weight:bold;font-size:16px}
+</style>
+</head>
+<body>
+<header>
+<h1>AFRICA VIDEO AI</h1>
+<p>La création vidéo intelligente accessible à tous.</p>
+</header>
+<main>
+<div class="card">
+<h2>Créer une vidéo</h2>
+<p>Décris la vidéo que tu souhaites créer.</p>
+<textarea id="prompt" placeholder="Exemple : Un film africain réaliste avec deux personnages qui discutent..."></textarea>
+<label>Style de vidéo</label>
+<select id="style">
+<option>Réaliste</option>
+<option>Cinématographique</option>
+<option>Publicitaire</option>
+<option>Dessin animé</option>
+<option>Documentaire</option>
+</select>
+<label>Durée</label>
+<select id="duration">
+<option>30 secondes</option>
+<option>1 minute</option>
+<option>2 minutes</option>
+<option>5 minutes</option>
+</select>
+<label>Format</label>
+<select id="format">
+<option>Vertical</option>
+<option>Horizontal</option>
+<option>Carré</option>
+</select>
+<br><br>
+<button onclick="prepare()">Préparer ma vidéo</button>
+<p id="result"></p>
+</div>
+<div class="card">
+<h2>Nos services</h2>
+<p>🎬 Création de films avec IA</p>
+<p>🎥 Texte en vidéo</p>
+<p>🎭 Personnages réalistes</p>
+<p>🎙️ Dialogues et voix</p>
+<p>📱 Vidéos pour les réseaux sociaux</p>
+</div>
+</main>
+<script>
+function prepare(){
+let p=document.getElementById('prompt').value.trim();
+if(!p){document.getElementById('result').innerText="Décris d'abord ta vidéo.";return;}
+document.getElementById('result').innerText="Ton projet est préparé. Le moteur de génération vidéo doit encore être connecté.";
+}
+</script>
+</body>
+</html>
